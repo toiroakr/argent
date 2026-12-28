@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38'
-        - 'pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86'
+        - 'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115'
     '.github/workflows/karinto.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/pages.yml':
@@ -20,7 +20,7 @@ workflows:
         - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
         - 'actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38'
         - 'actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf'
-        - 'pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86'
+        - 'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115'
     '.github/workflows/release.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-node@820762786026740c76f36085b0efc47a31fe5020'
@@ -89,5 +89,10 @@ dependencies:
     'pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86':
         ref: 'v6.0.10'
         commit: 'sha1-0977fd99725f1db4007ccb2928dbb4e90d06cc86'
+        owner_id: 21320719
+        repo_id: 262289747
+    'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115':
+        ref: 'v6.1.1'
+        commit: 'sha1-73e46992e05b19abd31f2f3c20e0e7370d762115'
         owner_id: 21320719
         repo_id: 262289747
