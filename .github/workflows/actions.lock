@@ -24,7 +24,7 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
-        - 'changesets/action@8488615a623b1b9c987934bb89eae8af6a946ac1'
+        - 'changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a'
         - 'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -71,9 +71,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'changesets/action@8488615a623b1b9c987934bb89eae8af6a946ac1':
-        ref: 'v2.1.1'
-        commit: 'sha1-8488615a623b1b9c987934bb89eae8af6a946ac1'
+    'changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a':
+        ref: 'v2.2.0'
+        commit: 'sha1-8e7ff653316c02f4d48119ea3c54515d9625d65a'
         owner_id: 51163350
         repo_id: 202093906
     'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115':
