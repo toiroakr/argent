@@ -35,7 +35,7 @@ test("repoFromStatement pulls the repo from SLSA provenance shapes", () => {
 
 /** Builds a fake fetch returning one npm attestation over the given statement. */
 function fetchWith(statement: unknown): typeof fetch {
-  const payload = Buffer.from(JSON.stringify(statement)).toString("base64");
+  const payload = btoa(JSON.stringify(statement));
   const bundle = {
     attestations: [
       { predicateType: "https://slsa.dev/provenance/v1", bundle: { dsseEnvelope: { payload } } },

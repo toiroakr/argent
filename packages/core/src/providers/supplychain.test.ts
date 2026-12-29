@@ -10,7 +10,7 @@ function attestationBundle(attestedRepo: string): unknown {
       buildDefinition: { externalParameters: { workflow: { repository: attestedRepo } } },
     },
   };
-  const payload = Buffer.from(JSON.stringify(statement)).toString("base64");
+  const payload = btoa(JSON.stringify(statement));
   return { attestations: [{ bundle: { dsseEnvelope: { payload } } }] };
 }
 
