@@ -4,7 +4,7 @@
     "lib": ["ES2022"],
     "types": ["node"],
     "outDir": "./dist",
-    "baseUrl": ".",
+    "rootDir": "..",
     "paths": {
       "@argent/core": ["../core/src/index.ts"]
     }
